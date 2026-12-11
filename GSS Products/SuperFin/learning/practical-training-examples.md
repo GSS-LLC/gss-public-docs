@@ -30,7 +30,7 @@
 სასწავლო ვიდეოების ჩაწერის შემდეგ ვებ-სუპერფინი განვითარდა; ვიდეო დაგეხმარებათ სამუშაოს შესრულების მიდგომის გაგებაში, ხოლო კონკრეტული ნაბიჯები გადაამოწმეთ ამავე გაკვეთილის ტექსტსა და თანდართულ სახელმძღვანელოში.
 
 - [ვიდეო: რეგისტრაცია](https://www.youtube.com/watch?v=mSB6qTu3xjQ&list=PLbTmcFV_bEA4DB0g8VI1AWPwtxGc99uN5) · [ვიდეო: ახალი ორგანიზაციის დამატება](https://www.youtube.com/watch?v=oOEsbNPkF9M&list=PLbTmcFV_bEA4DB0g8VI1AWPwtxGc99uN5) · [სასწავლო კურსის დასაწყისი](https://www.youtube.com/watch?v=mSB6qTu3xjQ&list=PLbTmcFV_bEA4DB0g8VI1AWPwtxGc99uN5)
-- [სამუშაო გარემო, მიმოხილვა და გადახდის ანგარიშები](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9) · [GSS ანგარიშზე რეგისტრაცია და სისტემაში შესვლა](https://supports.gss.ge/ka/info/public-qa-document/68/b8a3a536-716e-4eee-bf9c-c9b2fd3359b2)
+- [სამუშაო გარემო და ორგანიზაციის მიმოხილვა](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9) · [GSS ანგარიშზე რეგისტრაცია და სისტემაში შესვლა](https://supports.gss.ge/ka/info/public-qa-document/68/b8a3a536-716e-4eee-bf9c-c9b2fd3359b2)
 
 ## გაკვეთილი 2: ბასს-ის ანგარიშები და პროექტი „ძირითადი“
 
@@ -228,7 +228,7 @@
 - [GSS ანგარიშის ინსტრუქციების სარჩევი](https://supports.gss.ge/ka/info/public-qa-document/68/20bb7fa2-816c-4d0e-aac5-d223086675bb)
 - [სუპერფინისა და ვებ-სუპერფინის ინსტრუქციების სარჩევი](https://supports.gss.ge/ka/info/public-qa-document/68/2a8fc171-32f1-4aa4-94f6-44120ed7f208)
 - [GSS კონტაქტების ინსტრუქციების სარჩევი](https://supports.gss.ge/ka/info/public-qa-document/68/95868da2-6036-4854-9b19-ee771bbdf275)
-- [ვებ-სუპერფინი — სამუშაო გარემო, მიმოხილვა და გადახდა](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9)
+- [ვებ-სუპერფინი - სამუშაო გარემო და ორგანიზაციის მიმოხილვა](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9)
 - [ვებ-სუპერფინი — ანგარიშთა გეგმა და საწყისი ნაშთები](https://supports.gss.ge/ka/info/public-qa-document/68/be3d1a89-cf26-49b2-981a-b9dc6dbf5e1a)
 - [ვებ-სუპერფინი — საბუთების შექმნა, რედაქტირება და წაშლა](https://supports.gss.ge/ka/info/public-qa-document/68/dd850e29-d48e-47a3-9a52-973f3b71978e)
 - [ვებ-სუპერფინი — ბრუნვა და ანგარიშის ამონაწერი](https://supports.gss.ge/ka/info/public-qa-document/68/23d877d7-110c-42a8-abfd-772f42275d88)

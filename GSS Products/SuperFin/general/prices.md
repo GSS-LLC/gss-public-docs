@@ -109,6 +109,8 @@ SuperFin-ის ყოველთვიური მომსახურებ
 ### იხილეთ ასევე
 
 - [სუპერფინისა და ვებ-სუპერფინის ინსტრუქციების სარჩევი](https://supports.gss.ge/ka/info/public-qa-document/68/2a8fc171-32f1-4aa4-94f6-44120ed7f208)
-- [ვებ-სუპერფინი — სამუშაო გარემო, მიმოხილვა და გადახდა](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9)
+- [ვებ-სუპერფინი - სამუშაო გარემო და ორგანიზაციის მიმოხილვა](https://supports.gss.ge/ka/info/public-qa-document/68/66251d3a-d9a2-4b2e-8ef6-d55fdf349fc9)
+- [GSS გადახდები (Payments) - მომხმარებლის გზამკვლევი და თემატური სარჩევი](https://supports.gss.ge/ka/info/public-qa-document/68/77d4fcb9-a51b-4a6d-a4ab-b652102fb62f)
+- [GSS გადახდები - ფასის გამოთვლა, ვალუტის კურსი და ბანკით გადახდა](https://supports.gss.ge/ka/info/public-qa-document/68/85e29c01-e8a9-4e5b-896c-18040928cae4)
 - [ვებ-სუპერფინი — მონაცემების შენახვა უმოქმედობისას](https://supports.gss.ge/ka/info/public-qa-document/68/1b89948f-60ec-47ea-a201-d43e25db4d4e)
 - [სუპერფინი და ვებ-სუპერფინი — შესაძლებლობები](https://supports.gss.ge/ka/info/public-qa-document/68/269eb4f8-920d-4e11-9a18-643234f8184f)

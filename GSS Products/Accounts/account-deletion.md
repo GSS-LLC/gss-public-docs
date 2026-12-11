@@ -32,3 +32,4 @@
 - [GSS პროფილის მართვა, პაროლის დაყენება და ინტერფეისის ენა](https://supports.gss.ge/ka/info/public-qa-document/68/d456fec6-877d-4424-bef0-9652d9e9113b)
 - [საერთო ავტორიზაცია, სისტემიდან გამოსვლა და სხვა მომხმარებლით შესვლა](https://supports.gss.ge/ka/info/public-qa-document/68/8bdbe098-13b2-440f-a0f2-ec39c7395814)
 - [ვებ-სუპერფინი: მომხმარებლები და უფლებები](https://supports.gss.ge/ka/info/public-qa-document/68/e3cf7ba4-0120-452c-aec8-ae995443ba9b)
+- [GSS გადახდები: გადახდის ანგარიშების სია, შექმნა, მიმოხილვა და მენეჯერები](https://supports.gss.ge/ka/info/public-qa-document/68/7bee2e90-5c5b-4a26-abdb-a854be59b502)
