@@ -38,11 +38,11 @@
 1. **ჩატიდან („GSS AI ბუღალტერი“):** მისწერეთ ჩვეულებრივი ფრაზით, მაგალითად *„მომეცი მოგება-ზარალის Excel შაბლონი“*, *„ფორმა N 1-ის Excel შაბლონი მინდა“* ან *„გამომიგზავნე რეალიზაციის სტატისტიკის Excel შაბლონი“*. ერთ მოთხოვნაზე მზადდება ერთი ცარიელი Excel ფაილი და ბრუნდება პირდაპირ ჩატში, ელფოსტის გარეშე.
    - ასისტენტი მოქმედებას სასურველი შედეგით არჩევს: თუ ითხოვთ ორიგინალ, გამოუთვლელ ფაილს, ფაილი მოგივათ ჩატში; ხოლო თუ ითხოვთ თქვენი საბუღალტრო მონაცემებით გამოთვლილ ანგარიშგებას (თუნდაც სიტყვა „შაბლონი“ ახსენოთ, მაგალითად *„მოგება-ზარალის შაბლონით დამითვალე“*), სისტემა გამოთვლის ანგარიშგებას და ბმულს გამოგიგზავნით ელფოსტაზე.
 2. **პირდაპირი საჯარო ბმულებით:**
-   - [მოგება-ზარალი - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1K861qz7Mggod6z3Tq32cqFcvxdvDKQrF)
-   - [ფორმა N 1 - ფინანსური მდგომარეობა - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1YuPa2E6MbcpzHPEmlRqhosivE85D9OYQ)
-   - [ფორმა N 2 - საქმიანობის შედეგები - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1Lg0F31ZbrXn6oana4-RY6lnbs7nFt4kS)
-   - [მიღებული თანხების სტატისტიკა - 24 თვის განმავლობაში - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1CQMlSz10G0FhHY9tsIFqCiwbr0NRenp5)
-   - [რეალიზაციის სტატისტიკა - 24 თვის განმავლობაში - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1ybo04etI3pwb3-RlDEibln0f0LaYw4Iw)
+   - [მოგება-ზარალი - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1VK9MznxQXV_0cipygbx3EaEQOpvU2dEv)
+   - [ფორმა N 1 - ფინანსური მდგომარეობა - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1LfM1gC032qQhV9_m4PQoT3Rcf0FsFOGX)
+   - [ფორმა N 2 - საქმიანობის შედეგები - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1RkxREdw9b8_oFf2L9JnxoeUSHBOSBKhe)
+   - [მიღებული თანხების სტატისტიკა - 24 თვის განმავლობაში - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=19RiqcoDKik2vcHd3WUrv6irKJma8BzmK)
+   - [რეალიზაციის სტატისტიკა - 24 თვის განმავლობაში - ორიგინალი Excel ფაილი](https://drive.google.com/open?id=1CtSXvYhZihATV2l8JPm00sQvSLeaIgve)
    - [ყველა ორიგინალი Excel შაბლონის საერთო საქაღალდე](https://drive.google.com/drive/folders/1MQVbvm4HpVK2QlIf3OsOK6iaxUUKT16r)
 
 > **შენიშვნა:** საქაღალდეში ასევე ხელმისაწვდომია ცალკე სასწავლო ნიმუში [მოგება-ზარალი - SF XL შაბლონი](https://drive.google.com/open?id=156r9B9AHaAbtrmkWFZU-LE1KgEif52cq). ეს არ არის კატალოგის მე-6 ანგარიშგება - იგი განკუთვნილია ფორმულების შესასწავლად. მიმდინარე ფაილი პირდაპირ ატვირთვისას გამოთვლას ვერ გაივლის; გამოსათვლელად გამოიყენეთ ხუთიდან ერთ-ერთი კატალოგური ფაილი ან შექმენით საკუთარი Excel ფაილი ([Excel ანგარიშგების ფაილის შაბლონების შექმნა](https://supports.gss.ge/ka/info/qa-document/68/35e19c3e-7fdd-4256-9c49-d5df94573017)). ჩამოტვირთული ასლის ატვირთვამდე გადაამოწმეთ `SF_Repeats` სათაური (`range`, `direction`, `unit`, `previous`) - ძველი 3-სვეტიანი `source` თავსებადი აღარ არის.
