@@ -15,8 +15,8 @@
 4. **ახალი ორგანიზაციის გახსნა:**
    - დამოუკიდებელი სწავლისა და მუშაობისთვის გახსენით **„ახალი ორგანიზაცია“** ([იხილეთ ვიდეო — ორგანიზაციის გახსნა, მისი რეკვიზიტების და საწყისი ნაშთების შეტანა](https://www.youtube.com/watch?v=X4mOPj_3UZo&list=PLbTmcFV_bEA4ZCKg8Xj18J4_U-5KsFaPq)).
 5. **ვებ-სუპერფინთან დაკავშირება:**
-   - სუპერფინის შესაძლებლობების ნებისმიერი ადგილიდან წვდომისთვის დააკავშირეთ ორგანიზაცია **ვებ-სუპერფინს (`superfin.gss.ge`)** ([იხილეთ ინსტრუქცია — სუპერფინის და ვებ-სუპერფინის დაკავშირება](https://supports.gss.ge/ka/info/public-qa-document/68/1ZRqPgHxKvJ0qvwbpApu-1HexwM4nrcmb3RbpnQBoGMo)).
-   - [superfin.gss.ge — ონლაინ ბუღალტერია](https://superfin.gss.ge): **ერთი** მომხმარებლისთვის **სრული** მომსახურება **უფასოა**.
+   - სუპერფინის შესაძლებლობების ნებისმიერი ადგილიდან წვდომისთვის დააკავშირეთ ორგანიზაცია **ვებ-სუპერფინს (`superfin.gss.ge`)** ([იხილეთ ინსტრუქცია - სუპერფინის და ვებ-სუპერფინის დაკავშირება და საბუთების ავტომატური სინქრონიზაციის ჩართვა](https://supports.gss.ge/ka/info/public-qa-document/68/1ZRqPgHxKvJ0qvwbpApu-1HexwM4nrcmb3RbpnQBoGMo)).
+   - [superfin.gss.ge - ონლაინ ბუღალტერია](https://superfin.gss.ge): **ერთი** მომხმარებლისთვის **სრული** მომსახურება **უფასოა**.
 
 ---
 
@@ -27,7 +27,7 @@
 | **სუპერფინის (SuperFin) ქართული კლავიატურის საინსტალაციო პროგრამა** | [`superfin_kbd.zip`](https://gss.ge/Downloads/SuperFin/RemoteHelp/superfin_kbd.zip) | [ვიდეო დახმარება](https://www.youtube.com/watch?v=0RscRqK9Vm0&list=PLbTmcFV_bEA5LV6zUtn_Eq1FeIKYypGbl) |
 | **Microsoft Excel 2007-ის წვდომისა და იმპორტირებისთვის საჭირო აპლიკაცია** | [`AccessDatabaseEngine.zip`](https://gss.ge/Downloads/SuperFin/RemoteHelp/AccessDatabaseEngine.zip) | გამოიყენება Excel-იდან იმპორტისა და ბანკის ამონაწერის ჩატვირთვისთვის |
 | **სუპერფინის (SuperFin) განმაახლებელი (`SuperfinUpdater`)** | [`superfin_updater.zip`](https://gss.ge/Downloads/SuperFin/RemoteHelp/superfin_updater.zip) | არქივის გასახსნელად მიუთითეთ პაროლი: **`s`** · [ვიდეო დახმარება](https://www.youtube.com/watch?v=smJJsHUKf_M&list=PLbTmcFV_bEA5LV6zUtn_Eq1FeIKYypGbl) |
-| **ქსელური სუპერფინის (SuperFin) კლიენტის საინსტალაციო პაკეტი** | [`superfin_client_v_2.046.zip`](https://gss.ge/Downloads/SuperFin/RemoteHelp/superfin_client_v_2.046.zip) | ვერსია 2.046 (14 MB) |
+| **ქსელური სუპერფინის (SuperFin) კლიენტის საინსტალაციო პაკეტი** | [`superfin_client_v_2.046.zip`](https://gss.ge/Downloads/SuperFin/RemoteHelp/superfin_client_v_2.046.zip) | ვერსია 2.046 (17 MB) |
 
 ---
 
@@ -72,37 +72,21 @@ GSS-ის მხარდაჭერის გუნდთან დისტ�
 
 ### სხვადასხვა ოპერაციის ტიპები
 
-- [ანგარიშების ნაშთების გადახურვა ერთმანეთზე (`angarishebis_nashtebis_gadaxurva_ertmanetze.zip`, 3 KB)](https://gss.ge/Downloads/SuperFin/OperTypes/angarishebis_nashtebis_gadaxurva_ertmanetze.zip)
-- [ანგარიშის ნაშთების სტრუქტურული განულება (`angarishis_nashtebis_struqturuli_ganuleba.zip`, 3 KB)](https://gss.ge/Downloads/SuperFin/OperTypes/angarishis_nashtebis_struqturuli_ganuleba.zip)
 - [მომსახურების რეალიზაციაზე დასმა (`realizacia.zip`, 2 KB)](https://gss.ge/Downloads/SuperFin/OperTypes/realizacia.zip)
 - [მომსახურების ხარჯზე დასმა (`momsaxurebis_xarjze_dasma.zip`, 2 KB)](https://gss.ge/Downloads/SuperFin/OperTypes/momsaxurebis_xarjze_dasma.zip)
-- [ჯგუფური გატარებები (`jgufuri_gatarebebi.zip`, 2 KB)](https://gss.ge/Downloads/SuperFin/OperTypes/jgufuri_gatarebebi.zip)
 
 ---
 
-## ანგარიშგების ფორმები - ანგარიშები, სალარო, ხელფასი და საპენსიო დეკლარაციები
+## ანგარიშგების ფორმები - სალარო, ხელფასი და საპენსიო დეკლარაციები
 
-### 1. ანგარიშზე მოძრაობის ამონაწერები
-
-- [ანგარიშზე მოძრაობის ამონაწერი დეტალიზაციით საბალანსო + არასაბალანსო (6 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishis_amonaweri_detalizaciit.zip)
-- [ანგარიშზე მოძრაობის ამონაწერი შინაარსის მიხედვით (8 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/amonatseri_shinaarsit.zip)
-- [ანგარიშზე მოძრაობის ამონაწერი შინაარსის მიხედვით საბალანსო + არასაბალანსო (8 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishze_modzraobis_amonaceri_shinaarsis_mixedvit_sabalanso_arasabalanso.zip)
-- [ანგარიშის ამონაწერი საბუთების მიხედვით (5 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishis_amonaceri_sabutebis_mixedvit.zip)
-- [მყიდველის ამონაწერი გამოწერილი ფაქტურების მიხედვით (5 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/myidvelis_amonaweri_gamowerili_faqturebis_mixedvit.zip)
-
-### 2. ანგარიშის ბარათები
-
-- [ანგარიშის ბარათი (6 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishis_barati.zip)
-- [ანგარიშის ბარათი — დაყოფით (6 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishis_barati_dakofit.zip)
-
-### 3. სალაროს ორდერები
+### 1. სალაროს ორდერები
 
 - [არასაბალანსო გასავლის ორდერები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/arasabalanso_gasavlis_orderebi.zip)
 - [არასაბალანსო შემოსავლის ორდერები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/arasabalanso_shemosavlis_orderebi.zip)
 - [გასავლის ორდერები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gasavlis_orderebi.zip)
 - [შემოსავლის ორდერები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/shemosavlis_orderebi.zip)
 
-### 4. ხელფასის ანგარიშგებები
+### 2. ხელფასის ანგარიშგებები
 
 - [მითითებული პერიოდით პიროვნებაზე ხელფასის დარიცხვები (7 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mititebuli_periodit_pirovnebaze_xelfasis_daricxvebi.zip)
 - [მითითებული პერიოდით ხელფასის დარიცხვის ჯამობრივი უწყისი (7 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mititebuli_periodit_xelfasis_daricxvis_jamobrivi_ucyisi.zip)
@@ -111,66 +95,52 @@ GSS-ის მხარდაჭერის გუნდთან დისტ�
 - [დასაქმებულთა მ.შ. ქალების რაოდენობა და ხელფასი (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/dasaqmebulta_msh_qalebis_raodenoba_da_xelfasi.zip)
 - [ინფორმაცია პიროვნების შვებულების შესახებ (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/informacia_pirovnebis_shvebulebis_shesaxeb.zip)
 
-### 5. საპენსიო დეკლარაციები
+### 3. საპენსიო დეკლარაციები
 
-- [მარტივი საპენსიო დეკლარაცია (7 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/martivi_sapensio_deklaracia.zip)
-- [დეტალური საპენსიო დეკლარაცია (7 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/detaluri_sapensio_deklaracia.zip)
+- [მარტივი საპენსიო დეკლარაცია (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/martivi_sapensio_deklaracia.zip)
+- [დეტალური საპენსიო დეკლარაცია (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/detaluri_sapensio_deklaracia.zip)
 
 ---
 
 ## ანგარიშგების ფორმები - ვაჭრობა და წარმოება
 
-### 6. ვაჭრობა / წარმოების ანგარიშგებები
+### 4. ვაჭრობა / წარმოების ანგარიშგებები
 
 - [საქონლები მინიმალური ნაშთებით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/saqonlebi_minimaluri_nashtebit.zip)
-- [ნაშთები საწყობების მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/nashtebi_sackobebis_mixedvit.zip)
-- [პროდუქტზე ყველა საწყობში ერთნაირი თვითღირებულების გამოსაყვანი ცხრილი (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/produqtze_kvela_shackobshi_ertnairi_tvitgirebulebis_gamosakvani_cxrili.zip)
+- [ნაშთები საწყობების მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/nashtebi_sackobebis_mixedvit.zip)
 - [წარმოებულ პროდუქციაზე დამატებითი ხარჯების გადანაწილება (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/warmoebul_produqciaze_damatebiti_xarjebis_gadanacileba.zip)
 - [წარმოებული პროდუქცია და დახარჯული მასალები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/warmoebuli_produqcia_da_daxarjuli_masalebi.zip)
-- [საქონლები მომწოდებლის მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/saqonlebi_momcodeblis_mixedvit.zip)
-- [მომწოდებლები საქონლის მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/momcodeblebi_saqonlis_mixedvit.zip)
-- [მომწოდებლები საქონლის მიხედვით — გაშლილი თარიღით (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/momcodeblebi_saqonlis_mixedvit_(gashlili_tarigit).zip)
-- [მყიდველების ანგარიშზე ბრუნვა ექსპედიტორის მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mkidvelebis_angarishze_brunva_ekspeditoris_mixedvit.zip)
-- [მყიდველების დავალიანება ექსპედიტორების მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mkidvelebis_davalianeba_eqspeditorebis_mixedvit.zip)
-- [საქონლის მოძრაობა ექსპედიტორის მიხედვით (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/saqonlis_mozraoba_eqspeditoris_mixedvit.zip)
-- [საქონლის მოძრაობა ექსპედიტორის მყიდველების მიხედვით (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/saqonlis_mozraoba_eqspeditoris_myidvelebis_mixedvit.zip)
-- [მყიდველის დავალიანება-გადახდა (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mkidvelis_davalianeba_gadaxda.zip)
-- [მყიდველის დავალიანება-გადახდა — საბუთების მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/mkidvelis_davalianeba_gadaxda_sabutebis_mixedvit.zip)
+- [საქონლები მომწოდებლის მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/saqonlebi_momcodeblis_mixedvit.zip)
+- [მომწოდებლები საქონლის მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/momcodeblebi_saqonlis_mixedvit.zip)
+- [მომწოდებლები საქონლის მიხედვით - გაშლილი თარიღით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/momcodeblebi_saqonlis_mixedvit_(gashlili_tarigit).zip)
 - [რეალიზაცია / დაბრუნება (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/realizacia_dabruneba.zip)
-- [რეალიზაცია / დაბრუნება — საქაღალდის არჩევით (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/realizacia_dabruneba_(folderebit).zip)
+- [რეალიზაცია / დაბრუნება - საქაღალდის არჩევით (4 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/realizacia_dabruneba_(folderebit).zip)
 - [გასავლის ზედდებულები გადამზიდავების მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gasavlis_zeddebulebi_gadamzidavebis_mixedvit.zip)
-- [გასავლის ზედდებულები გადამზიდავებისა და მძღოლების მიხედვით (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gasavlis_zeddebulebi_gadamzidavebis_da_mzrolebis_mixedvit.zip)
-- [მყიდველისათვის გამოწერილი ზედნადებების ელექტრონული რეესტრი (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gamowerili_zednadebebis_eleqtronuli_reestri.zip)
-- [მომწოდებლის მიერ გამოწერილი ზედნადებების ელექტრონული რეესტრი (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/migebuli_zednadebebis_eleqtronuli_reestri.zip)
-- [ძველი ბალანსი (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/dzveli_balansi.zip)
-- [საბუთების გამობეჭდვა (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/sabutebis_gamobechdva.zip)
+- [გასავლის ზედდებულები გადამზიდავებისა და მძღოლების მიხედვით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gasavlis_zeddebulebi_gadamzidavebis_da_mzrolebis_mixedvit.zip)
+- [საბუთების გამობეჭდვა (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/sabutebis_gamobechdva.zip)
 
 ---
 
 ## ანგარიშგების ფორმები - ფასეულობა და სხვა ანგარიშგებები
 
-### 7. ფასეულობის ანგარიშგებები
+### 5. ფასეულობის ანგარიშგებები
 
 - [ძირითადი საშუალებები (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/ziritadi_sashualebebi.zip)
-- [მიღებული ძირითადი საშუალებები (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/migebuli_ziritadi_sashualebebi.zip)
+- [მიღებული ძირითადი საშუალებები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/migebuli_ziritadi_sashualebebi.zip)
 
-### 8. სხვადასხვა ანგარიშგებები
+### 6. სხვადასხვა ანგარიშგებები
 
-- [ანგარიშებთან დაკავშირებული ორგანიზაციები (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishebtan_dakavshirebuli_organizaciebi.zip)
+- [ანგარიშებთან დაკავშირებული ორგანიზაციები (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishebtan_dakavshirebuli_organizaciebi.zip)
 - [ანგარიშებთან დაკავშირებული ორგანიზაციები ტელეფონებით (3 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/angarishebtan_dakavshirebuli_organizaciebi_telefonebit.zip)
-- [გატარებებში მონაწილე ქვეანგარიშების მქონე ანგარიშები (2 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gatarebebshi_monacile_qveangarishebis_mqone_angarishebi.zip)
+- [გატარებებში მონაწილე ქვეანგარიშების მქონე ანგარიშები (1 KB; zip)](https://gss.ge/Downloads/SuperFin/Reports/gatarebebshi_monacile_qveangarishebis_mqone_angarishebi.zip)
 
 ---
 
 ## GSS ექსელის ფორმები
 
 - [მინდობილობა (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/mindobiloba.zip)
-- [შესრულებული სამუშაოს აქტი — ფორმა N2 (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/shesrulebuli_samushaos_aqti_forma_n2.zip)
-- [შესრულებული სამუშაოს აქტი — ფორმა N3 (38 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/shesrulebuli_samushaos_aqti_forma_n3.zip)
-- [შესყიდვების აქტი (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/shesyidvis_aqti.zip)
-- [დანართი # 8 — მომხმარებელზე ფულის დაბრუნების ან შეცდომით ამობეჭდილი ჩეკის ფაქტის დაფიქსირების აქტი (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/danarti_8_fulis_dabrunebis_an_shecdomit_amobechdili_chekis_aqti.zip)
-- [დანართი # 9 — საკონტროლო-სალარო აპარატის შესაკეთებლად გადაცემის და უკან დაბრუნების აქტი (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/danarti_9_ssa_is_shesaketebelad_gadacemis_da_dabrunebi_aqti.zip)
-- [დანართი #10 — სსა-ის შესაკეთებლად გადაცემისას სარეზერვო სსა-ების დადგმისა და დაბრუნების აქტი (9 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/danarti_10_sarezervo_ssa_is_dadgmisa_da_dabrunebis_aqti.zip)
+- [შესრულებული სამუშაოს აქტი - ფორმა N2 (10 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/shesrulebuli_samushaos_aqti_forma_n2.zip)
+- [შესრულებული სამუშაოს აქტი - ფორმა N3 (39 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/shesrulebuli_samushaos_aqti_forma_n3.zip)
 - [გავლილი მანძილის რეესტრი (6 KB; zip)](https://gss.ge/Downloads/SuperFin/GSSExcel/gavlili_mandzilis_reestri.zip)
 
 
